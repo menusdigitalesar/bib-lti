@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIB — Legal Tech Intelligence</title>
+  <meta name="description" content="Consultora LegalTech que transforma la forma en que el ecosistema legal analiza, decide y evoluciona. Ecosistema LegalTech 360°." />
+  <meta property="og:title" content="BIB — Legal Tech Intelligence" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ═══════════ NAV ═══════════ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#inicio" class="nav-brand" aria-label="BIB Legal Tech Intelligence">
+      <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" stroke="url(#ng1)" stroke-width="1.5"/>
+        <path d="M24 10c-7.7 0-14 6.3-14 14s6.3 14 14 14 14-6.3 14-14-6.3-14-14-14z" stroke="url(#ng1)" stroke-width="1.2" fill="none"/>
+        <line x1="10" y1="24" x2="38" y2="24" stroke="url(#ng1)" stroke-width="1.2"/>
+        <path d="M16 14c2 3 4 7 8 10s6 7 8 10" stroke="url(#ng1)" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <path d="M32 14c-2 3-4 7-8 10s-6 7-8 10" stroke="url(#ng1)" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <defs>
+          <linearGradient id="ng1" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00c5a8"/><stop offset="100%" stop-color="#c9982a"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div>
+        <span class="brand-name">BIB</span>
+        <span class="brand-sub">Legal Tech Intelligence</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegación">
+      <a href="#ecosistema" class="nav-link">Ecosistema 360°</a>
+      <a href="#ebook" class="nav-link">E-Book</a>
+      <a href="#para-quien" class="nav-link">¿Para quién?</a>
+      <a href="#beneficios" class="nav-link">Beneficios</a>
+      <a href="https://wa.me/1234567890" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Consultar →</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-grid"></div>
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+    <div class="hero-glow g3"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-pill reveal">
+        <span class="pill-dot" aria-hidden="true"></span>
+        Consultora LegalTech · El Palomar, Buenos Aires
+      </div>
+
+      <h1 class="hero-title reveal d-1">
+        El derecho se analiza<br>
+        <span class="title-cycle-wrap">
+          <span class="title-cycle" id="titleCycle">diferente.</span>
+        </span>
+      </h1>
+
+      <p class="hero-sub reveal d-2">
+        <strong>BIB</strong> transforma la forma en que el ecosistema legal piensa, decide y evoluciona.
+        Datos, tecnología y propósito conectados.
+      </p>
+
+      <div class="hero-tags reveal d-3">
+        <span class="tag tag-te">LegalTech 360°</span>
+        <span class="tag tag-go">IA & Machine Learning</span>
+        <span class="tag">Compliance & Riesgo</span>
+        <span class="tag">Innovación Legal</span>
+      </div>
+
+      <div class="hero-actions reveal d-4">
+        <a href="#ebook" class="btn btn-gold btn-lg btn-glow-anim">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Descargar E-Book gratis
+        </a>
+        <a href="#ecosistema" class="btn btn-ghost btn-lg">Ver Ecosistema 360° →</a>
+      </div>
+    </div>
+
+    <!-- VISUAL LEGAL -->
+    <div class="hero-visual reveal d-2" aria-hidden="true">
+      <div class="scales-wrap">
+        <div class="scales-ring"></div>
+        <div class="scales-ring"></div>
+        <div class="scales-ring"></div>
+
+        <!-- Balanza de la justicia SVG -->
+        <svg class="scales-svg" viewBox="0 0 120 120" fill="none">
+          <defs>
+            <linearGradient id="sg1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00c5a8"/>
+              <stop offset="50%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#c9982a"/>
+            </linearGradient>
+          </defs>
+          <!-- Palo central -->
+          <line x1="60" y1="20" x2="60" y2="95" stroke="url(#sg1)" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Base -->
+          <line x1="40" y1="95" x2="80" y2="95" stroke="url(#sg1)" stroke-width="3" stroke-linecap="round"/>
+          <!-- Barra horizontal -->
+          <line x1="20" y1="38" x2="100" y2="38" stroke="url(#sg1)" stroke-width="2" stroke-linecap="round"/>
+          <!-- Cadena izquierda -->
+          <line x1="20" y1="38" x2="20" y2="58" stroke="url(#sg1)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+          <!-- Cadena derecha -->
+          <line x1="100" y1="38" x2="100" y2="55" stroke="url(#sg1)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+          <!-- Plato izquierdo -->
+          <ellipse cx="20" cy="62" rx="14" ry="5" stroke="url(#sg1)" stroke-width="1.8" fill="rgba(0,197,168,.08)"/>
+          <!-- Plato derecho -->
+          <ellipse cx="100" cy="59" rx="14" ry="5" stroke="url(#sg1)" stroke-width="1.8" fill="rgba(201,152,42,.08)"/>
+          <!-- Punto centro -->
+          <circle cx="60" cy="38" r="3.5" fill="#00c5a8" opacity=".8"/>
+          <!-- Glow point top -->
+          <circle cx="60" cy="20" r="3" fill="#c9982a" opacity=".9"/>
+        </svg>
+
+        <div class="scales-orbit">
+          <div class="orbit-item">⚡ Automatización</div>
+          <div class="orbit-item">🧠 IA & NLP</div>
+          <div class="orbit-item">📊 Datos</div>
+          <div class="orbit-item">🔒 Compliance</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS BAR -->
+  <div class="hero-stats-bar">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-n an-num" data-target="8" data-suffix=" pilares">0</span>
+          <span class="stat-l">Ecosistema 360°</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-n an-num" data-target="360" data-suffix="°">0°</span>
+          <span class="stat-l">Visión integral</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-n">100%</span>
+          <span class="stat-l">Centrado en personas</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-n">+5</span>
+          <span class="stat-l">Años en LegalTech</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Inteligencia de Datos</span><span class="dsep">·</span>
+    <span>Automatización Legal</span><span class="dsep">·</span>
+    <span>Compliance & Riesgo</span><span class="dsep">·</span>
+    <span>Tecnologías Disruptivas</span><span class="dsep">·</span>
+    <span>Machine Learning</span><span class="dsep">·</span>
+    <span>Blockchain</span><span class="dsep">·</span>
+    <span>Gestión del Conocimiento</span><span class="dsep">·</span>
+    <span>Cultura & Talento</span><span class="dsep">·</span>
+    <span>Inteligencia de Datos</span><span class="dsep">·</span>
+    <span>Automatización Legal</span><span class="dsep">·</span>
+    <span>Compliance & Riesgo</span><span class="dsep">·</span>
+    <span>Tecnologías Disruptivas</span><span class="dsep">·</span>
+    <span>Machine Learning</span><span class="dsep">·</span>
+    <span>Blockchain</span><span class="dsep">·</span>
+    <span>Gestión del Conocimiento</span><span class="dsep">·</span>
+    <span>Cultura & Talento</span><span class="dsep">·</span>
+  </div>
+</div>
+
+<!-- ═══════════ ECOSISTEMA 360 ═══════════ -->
+<section class="section" id="ecosistema">
+  <div class="container">
+    <div class="sect-head reveal">
+      <p class="eyebrow">El núcleo de BIB</p>
+      <h2>Ecosistema <span class="h2-accent">LegalTech 360°</span></h2>
+      <p class="sect-sub">Personas, tecnología y propósito conectados. Ocho dimensiones que transforman el ecosistema legal de adentro hacia afuera.</p>
+    </div>
+
+    <div class="eco-grid">
+      <article class="eco-card reveal d-1">
+        <div class="eco-num">01</div>
+        <div class="eco-icon ei-te">📊</div>
+        <h3>Inteligencia de Datos</h3>
+        <p>Datos estructurados y no estructurados que se convierten en información accionable para mejores decisiones.</p>
+      </article>
+
+      <article class="eco-card reveal d-2">
+        <div class="eco-num">02</div>
+        <div class="eco-icon ei-vi">⚙️</div>
+        <h3>Automatización</h3>
+        <p>Procesos más eficientes, menor riesgo y mayor productividad. El tiempo que ganás, lo invertís en valor real.</p>
+      </article>
+
+      <article class="eco-card reveal d-3">
+        <div class="eco-num">03</div>
+        <div class="eco-icon ei-go">📚</div>
+        <h3>Gestión del Conocimiento</h3>
+        <p>Información organizacional que se comparte, aprende y multiplica. El conocimiento no se va con las personas.</p>
+      </article>
+
+      <article class="eco-card reveal d-4">
+        <div class="eco-num">04</div>
+        <div class="eco-icon ei-gr">🤝</div>
+        <h3>Colaboración</h3>
+        <p>Equipos conectados, comunicación efectiva y trabajo sin fronteras entre áreas jurídicas y de negocio.</p>
+      </article>
+
+      <article class="eco-card reveal d-1">
+        <div class="eco-num">05</div>
+        <div class="eco-icon ei-te">🎯</div>
+        <h3>Experiencia del Cliente</h3>
+        <p>Soluciones centradas en las necesidades reales de los clientes, con valor medible y resultados concretos.</p>
+      </article>
+
+      <article class="eco-card reveal d-2">
+        <div class="eco-num">06</div>
+        <div class="eco-icon ei-vi">🛡️</div>
+        <h3>Compliance & Riesgo</h3>
+        <p>Anticipar, evaluar y gestionar riesgos para proteger lo que importa. Decisiones legales con respaldo de datos.</p>
+      </article>
+
+      <article class="eco-card reveal d-3">
+        <div class="eco-num">07</div>
+        <div class="eco-icon ei-go">🚀</div>
+        <h3>Tecnologías Disruptivas</h3>
+        <p>IA, Machine Learning, NLP y Blockchain aplicadas al mundo legal. No como moda, sino como ventaja real.</p>
+      </article>
+
+      <article class="eco-card reveal d-4">
+        <div class="eco-num">08</div>
+        <div class="eco-icon ei-gr">🌱</div>
+        <h3>Cultura & Talento</h3>
+        <p>Personas curiosas, adaptables y con mentalidad innovadora que lideran el cambio desde adentro.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ E-BOOK ═══════════ -->
+<div class="ebook-band" id="ebook">
+  <div class="ebook-bg" aria-hidden="true">
+    <div class="ebook-glow-l"></div>
+    <div class="ebook-glow-r"></div>
+  </div>
+  <div class="container ebook-inner">
+    <div class="reveal">
+      <p class="ebook-label">E-Book gratuito · Descarga inmediata</p>
+      <h2 class="ebook-title">Los Nuevos Paradigmas<br>de <span>Análisis Legal</span></h2>
+      <p class="ebook-desc">Una visión 360° del ecosistema LegalTech y su impacto en la profesión. Modelos de trabajo que integran datos, tecnología y pensamiento crítico.</p>
+      <blockquote class="ebook-quote">"Nuevas miradas. Mejores decisiones. Más valor para el ecosistema legal."</blockquote>
+      <div class="ebook-actions">
+        <a href="https://www.byBIB.com" class="btn btn-gold btn-lg btn-glow-anim" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Descargar ahora — byBIB.com
+        </a>
+        <a href="https://wa.me/1234567890" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="ebook-cover reveal d-2" aria-hidden="true">
+      <div class="ebook-glow-book"></div>
+      <div class="ebook-book">
+        <div class="ebook-book-spine"></div>
+        <div class="ebook-book-icon">⚖️</div>
+        <div class="ebook-book-title">Los Nuevos Paradigmas de Análisis</div>
+        <div class="ebook-book-sub">+ Ecosistema LegalTech 360°</div>
+        <div class="ebook-book-brand">BY BIB</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ PARA QUIÉN ═══════════ -->
+<section class="section section-dark" id="para-quien">
+  <div class="container">
+    <div class="sect-head reveal">
+      <p class="eyebrow">Audiencia</p>
+      <h2>¿Para quién<br>es BIB?</h2>
+      <p class="sect-sub">Para quienes ven el cambio como una oportunidad, no como una amenaza.</p>
+    </div>
+
+    <div class="audience-grid">
+      <article class="aud-card reveal d-1">
+        <div class="aud-icon">⚖️</div>
+        <h3>Abogados y líderes legales</h3>
+        <p>Profesionales que quieren tomar mejores decisiones con datos y tecnología de su lado.</p>
+      </article>
+      <article class="aud-card reveal d-2">
+        <div class="aud-icon">🏛️</div>
+        <h3>Departamentos jurídicos</h3>
+        <p>Áreas legales corporativas que buscan eficiencia, automatización y reducción de riesgos.</p>
+      </article>
+      <article class="aud-card reveal d-3">
+        <div class="aud-icon">🚀</div>
+        <h3>Emprendedores LegalTech</h3>
+        <p>Founders y equipos que construyen el futuro de los servicios legales con tecnología.</p>
+      </article>
+      <article class="aud-card reveal d-4">
+        <div class="aud-icon">🎓</div>
+        <h3>Académicos y estudiantes</h3>
+        <p>El próximo ecosistema legal se forma hoy. Quienes estudian el cambio, lo lideran.</p>
+      </article>
+      <article class="aud-card reveal d-1">
+        <div class="aud-icon">💡</div>
+        <h3>Innovadores de la industria</h3>
+        <p>Profesionales de cualquier sector que intersecta con el mundo legal y quieren liderar el cambio.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ BENEFICIOS ═══════════ -->
+<section class="section" id="beneficios">
+  <div class="container">
+    <div class="sect-head reveal">
+      <p class="eyebrow">Valor diferencial</p>
+      <h2>Lo que BIB<br>transforma.</h2>
+    </div>
+
+    <div class="ben-grid">
+      <article class="ben-item reveal d-1">
+        <div class="ben-check">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ben-body">
+          <h3>Mejores decisiones basadas en análisis</h3>
+          <p>Dejás de decidir por intuición y empezás a decidir con datos. El contexto importa. La tecnología lo revela.</p>
+        </div>
+      </article>
+
+      <article class="ben-item reveal d-2">
+        <div class="ben-check">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ben-body">
+          <h3>Mayor eficiencia y reducción de riesgos</h3>
+          <p>Procesos legales automatizados que liberan tiempo, reducen errores humanos y escalan sin fricción.</p>
+        </div>
+      </article>
+
+      <article class="ben-item reveal d-3">
+        <div class="ben-check">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ben-body">
+          <h3>Innovación sostenible centrada en personas</h3>
+          <p>La tecnología no reemplaza el criterio legal. Lo potencia. BIB diseña transformaciones que duran.</p>
+        </div>
+      </article>
+
+      <article class="ben-item reveal d-4">
+        <div class="ben-check">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ben-body">
+          <h3>Ventaja competitiva real</h3>
+          <p>Mientras otros esperan, vos ya operás diferente. El mundo legal cambia. Quien lo entiende primero, lidera.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA FINAL ═══════════ -->
+<section class="cta-band" id="contacto">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="container">
+    <h2 class="cta-title reveal">El futuro del mundo legal<br>se analiza diferente.<br>¿Estás listo para liderarlo?</h2>
+    <p class="cta-sub reveal d-1">Descargá el e-book gratuito o escribinos para conocer cómo BIB puede transformar tu organización legal.</p>
+    <div class="cta-acts reveal d-2">
+      <a href="https://www.byBIB.com" class="btn btn-gold btn-xl btn-glow-anim" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Descargar E-Book — byBIB.com
+      </a>
+      <a href="https://wa.me/1234567890?text=Hola!%20quiero%20saber%20m%C3%A1s%20sobre%20BIB%20LegalTech"
+         class="btn btn-primary btn-xl" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Hablar con BIB
+      </a>
+    </div>
+    <div class="cta-checks reveal d-3">
+      <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#00c5a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> E-book gratuito</span>
+      <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#00c5a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Sin registro previo</span>
+      <span><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="#c9982a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Acceso a byBIB.com</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#inicio" class="nav-brand">
+      <svg class="brand-icon" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" stroke="url(#ng2)" stroke-width="1.5"/>
+        <line x1="10" y1="24" x2="38" y2="24" stroke="url(#ng2)" stroke-width="1.2"/>
+        <path d="M16 14c2 3 4 7 8 10s6 7 8 10" stroke="url(#ng2)" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <path d="M32 14c-2 3-4 7-8 10s-6 7-8 10" stroke="url(#ng2)" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <defs><linearGradient id="ng2" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00c5a8"/><stop offset="100%" stop-color="#c9982a"/></linearGradient></defs>
+      </svg>
+      <div>
+        <span class="brand-name">BIB</span>
+        <span class="brand-sub">Legal Tech Intelligence</span>
+      </div>
+    </a>
+    <nav class="footer-nav">
+      <a href="#ecosistema">Ecosistema 360°</a>
+      <a href="#ebook">E-Book</a>
+      <a href="#para-quien">¿Para quién?</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="https://www.byBIB.com" target="_blank" rel="noopener">byBIB.com</a>
+    </nav>
+    <p class="footer-copy">© 2026 BIB Legal Tech Intelligence — Ciudad Jardín El Palomar, Buenos Aires.</p>
+  </div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/1234567890?text=Hola!%20quiero%20saber%20m%C3%A1s%20sobre%20BIB%20LegalTech"
+   class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp BIB">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button class="back-top" id="backTop" aria-label="Volver al inicio">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
